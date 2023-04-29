@@ -1,9 +1,11 @@
 Welcome to the final-project-Ruthvik-Chanda wiki !!
 
-#Overview
+**#Overview**
+
 This page provide's an overview of <Ruthvik R Chanda's> contribution to the AESD Final Project
 
-#Video Outline
+**#Video Outline**
+
 See <>
 The video demonstrates the following:
 
@@ -13,7 +15,8 @@ The video demonstrates the following:
 
 3. Sending Humidity Sensor Data over MQTT
 
-#Challenges
+**#Challenges**
+
 My most difficult challenge when implementing this project were:
 
 1. Setting up the buildroot for Raspberry Pi 3 in first and then shifting to Raspberry Pi 4 due to hardware issues.
@@ -27,7 +30,8 @@ My most difficult challenge when implementing this project were:
 5. Communication of Client - Server
 
 
-#Lessons Learned
+**#Lessons Learned**
+
 The most important topics I learned from this project were:
 
 1. GPIO Interfacing using Wiring Pi
